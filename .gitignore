@@ -1,0 +1,111 @@
+# ActivityWatch source directories (upstream, not our code)
+aw-server/
+aw-server-rust/
+aw-watcher-afk/
+aw-watcher-input/
+aw-watcher-window/
+aw-notify/
+
+# Binaries and compiled libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+aw-awatcher
+aw-qt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/tmp/quickshell.log
+
+# Local state
+.local/
+*.zip
+
+# Large libraries (bundled)
+lib*.so*
+libatk*
+libbrotli*
+libcairo*
+libcrypto*
+libdbus*
+libepoxy*
+libexpat*
+libffi*
+libfribidi*
+libgcc*
+libgcrypt*
+libgdk*
+libgmodule*
+libgpg*
+libgraphite*
+libgssapi*
+libgtk*
+libicu*
+libjpeg*
+libk5crypto*
+libkrb5*
+liblz4*
+liblzma*
+libmount*
+libpango*
+libpcre*
+libpixman*
+libpng*
+libpython*
+libQt6*
+libreadline*
+libselinux*
+libssl*
+libstdc++*
+libsystemd*
+libthai*
+libtinfo*
+libuuid*
+libX11*
+libXau*
+libxcb*
+libXcomposite*
+libXcursor*
+libXdamage*
+libXdmcp*
+libXext*
+libXfixes*
+libXinerama*
+libXi*
+libxkbcommon*
+libXrandr*
+libXrender*
+libz*
+libzstd*
+
+# Python packages
+importlib_metadata-*.dist-info/
+setuptools/
+PyQt6/
+certifi/
+pytz/
+werkzeug-*.dist-info/
+jaraco/
